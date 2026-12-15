@@ -14,8 +14,10 @@ void draw(){
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
-
+  rect(175,32,50,50);// top of hat 
+  rect(160,80,80,20);//botom of hat 
+  line(150,170,100,150)
+   
 }
 
 //🟡Extra FUN Features Ms. Hall Added
